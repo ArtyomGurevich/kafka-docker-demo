@@ -74,15 +74,6 @@ flowchart TD
 
 ---
 
-## 🛠️ Skills Demonstrated
-- Docker Compose orchestration
-- Kafka basics (topics, producers, consumers, consumer groups)
-- Healthchecks and service dependencies
-- Debugging container issues (mounts, logs, race conditions)
-- End‑to‑end event pipeline visibility
-
----
-
 ## 🔮 Future Improvements
 - Add monitoring (Prometheus + Grafana)
 - Deploy with Terraform or GitOps
